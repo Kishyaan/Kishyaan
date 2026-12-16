@@ -1,14 +1,10 @@
-&#x20;\<div align="center">
-
-\<img src="./assets/profile-banner.png" width="100%" alt="Kishyaan Pixel Art Banner"/>
+![Kishyaan Pixel Art Banner](./assets/profile-banner.png)
 
 # KISHYAAN
 
 ### DATA ANALYTICS · ARTIFICIAL INTELLIGENCE
 
 *Exploring data. Building intelligence. Creating solutions.*
-
-\</div>
 
 ---
 
@@ -18,14 +14,13 @@ I'm a developer interested in exploring the intersection of **Data Analytics, Ar
 
 I enjoy working with data, developing applications, experimenting with technologies and transforming ideas into practical solutions.
 
-My interests include:
-
+**Areas of Interest**
 - Data Analytics & Data Science
 - Artificial Intelligence & Machine Learning
 - Statistical Analysis & Predictive Modelling
-- Data Mining & Visualisation
+- Data Mining & Data Visualisation
 - Software & Application Development
-- Automation and Intelligent Systems
+- Automation & Intelligent Systems
 
 ---
 
@@ -33,11 +28,11 @@ My interests include:
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,html,css](https://skillicons.dev/icons?i=python,java,cpp,js,html,css)" /> \</p>
+![Languages](https://skillicons.dev/icons?i=python,java,cpp,js,html,css)
 
 ### Data Analytics & Data Science
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,mysql](https://skillicons.dev/icons?i=python,mysql)" /> \</p>
+![Data Tools](https://skillicons.dev/icons?i=python,mysql)
 
 `Python` · `SQL` · `R` · `SAS` · `Statistics` · `Data Analysis` · `Data Mining` · `Predictive Modelling`
 
@@ -47,24 +42,20 @@ My interests include:
 
 ### Frameworks & Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,tailwind,fastapi,nodejs](https://skillicons.dev/icons?i=react,tailwind,fastapi,nodejs)" />
-\</p>
+![Frameworks](https://skillicons.dev/icons?i=react,tailwind,fastapi,nodejs)
 
 `React` · `FastAPI` · `Tailwind CSS` · `REST APIs`
 
 ### Systems & Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,redhat,bash,git,github,vscode,blender](https://skillicons.dev/icons?i=linux,redhat,bash,git,github,vscode,blender)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=linux,redhat,bash,git,github,vscode,blender)
 
 `Linux` · `Red Hat` · `Bash` · `Git` · `GitHub` · `VS Code` · `Blender`
 
 ---
 
-\<div align="center">
+<div align="center">
 
 *THINK. BUILD. ANALYSE. INNOVATE.*
 
-\</div>
+</div>
