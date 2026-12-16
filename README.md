@@ -1,5 +1,3 @@
-![Kishyaan Pixel Art Banner](./assets/profile-banner.png)
-
 # KISHYAAN
 
 ### DATA ANALYTICS · ARTIFICIAL INTELLIGENCE
