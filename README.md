@@ -1,59 +1,79 @@
-# KISHYAAN
+![FRIDAY HUD](https://capsule-render.vercel.app/api?type=rect&height=160&color=0:06121F,50:0A3045,100:00BFEA&text=F.R.I.D.A.Y.%20%2F%2F%20DEVELOPER%20INTERFACE&fontColor=7DEBFF&fontSize=30&fontAlignY=50&animation=fadeIn)
 
-### DATA ANALYTICS · ARTIFICIAL INTELLIGENCE
+<div align="center">
 
-*Exploring data. Building intelligence. Creating solutions.*
+# K I S H Y A A N
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=39DDF5&center=true&vCenter=true&width=700&height=50&lines=DATA+ANALYTICS;ARTIFICIAL+INTELLIGENCE;MACHINE+LEARNING;SOFTWARE+DEVELOPMENT;BUILDING+INTELLIGENT+SYSTEMS)](https://git.io/typing-svg)
+
+**◈ ANALYSE · ENGINEER · INNOVATE ◈**
+
+</div>
 
 ---
 
-## `01` — ABOUT
+### ◈ SYSTEM OVERVIEW
 
-I'm a developer interested in exploring the intersection of **Data Analytics, Artificial Intelligence and Software Development**.
+| MODULE | STATUS |
+|:---|:---|
+| DATA ANALYTICS | 🟢 OPERATIONAL |
+| ARTIFICIAL INTELLIGENCE | 🟢 OPERATIONAL |
+| MACHINE LEARNING | 🟢 OPERATIONAL |
+| SOFTWARE DEVELOPMENT | 🟢 OPERATIONAL |
 
-I enjoy working with data, developing applications, experimenting with technologies and transforming ideas into practical solutions.
+---
 
-**Areas of Interest**
+### ◈ ABOUT
+
+I'm a developer interested in the intersection of **Data Analytics, Artificial Intelligence and Software Development**.
+
+I explore data, develop applications, experiment with emerging technologies and build solutions that transform ideas into practical implementations.
+
+**Primary domains**
+
 - Data Analytics & Data Science
 - Artificial Intelligence & Machine Learning
 - Statistical Analysis & Predictive Modelling
 - Data Mining & Data Visualisation
 - Software & Application Development
-- Automation & Intelligent Systems
+- Intelligent and Data-Driven Systems
 
 ---
 
-## `02` — TECH STACK
+### ◈ TECHNICAL ARSENAL
 
-### Programming Languages
+**01 / PROGRAMMING LANGUAGES**
 
-![Languages](https://skillicons.dev/icons?i=python,java,cpp,js,html,css)
+![Languages](https://skillicons.dev/icons?i=python,java,cpp,js,html,css&theme=dark)
 
-### Data Analytics & Data Science
+**02 / DATA ANALYTICS & DATA SCIENCE**
 
-![Data Tools](https://skillicons.dev/icons?i=python,mysql)
+![Data](https://skillicons.dev/icons?i=python,mysql,r&theme=dark)
 
-`Python` · `SQL` · `R` · `SAS` · `Statistics` · `Data Analysis` · `Data Mining` · `Predictive Modelling`
+`PYTHON` · `SQL` · `R` · `SAS` · `STATISTICS` · `DATA MINING` · `PREDICTIVE MODELLING`
 
-### Artificial Intelligence & Machine Learning
+**03 / ARTIFICIAL INTELLIGENCE**
 
-`Machine Learning` · `Predictive Analytics` · `AI Applications` · `Data-Driven Systems`
+`MACHINE LEARNING` · `PREDICTIVE ANALYTICS` · `AI APPLICATIONS` · `INTELLIGENT SYSTEMS`
 
-### Frameworks & Development
+**04 / FRAMEWORKS & DEVELOPMENT**
 
-![Frameworks](https://skillicons.dev/icons?i=react,tailwind,fastapi,nodejs)
+![Frameworks](https://skillicons.dev/icons?i=react,tailwind,fastapi,nodejs&theme=dark)
 
-`React` · `FastAPI` · `Tailwind CSS` · `REST APIs`
+`REACT` · `FASTAPI` · `TAILWIND CSS` · `REST API`
 
-### Systems & Tools
+**05 / SYSTEMS & TOOLS**
 
-![Tools](https://skillicons.dev/icons?i=linux,redhat,bash,git,github,vscode,blender)
+![Tools](https://skillicons.dev/icons?i=linux,redhat,bash,git,github,vscode,blender&theme=dark)
 
-`Linux` · `Red Hat` · `Bash` · `Git` · `GitHub` · `VS Code` · `Blender`
+`LINUX` · `RED HAT` · `BASH` · `GIT` · `GITHUB` · `VS CODE` · `BLENDER`
 
 ---
 
 <div align="center">
 
-*THINK. BUILD. ANALYSE. INNOVATE.*
+![Footer](https://capsule-render.vercel.app/api?type=rect&height=70&color=0:00BFEA,100:06121F&section=footer)
+
+<sub>F.R.I.D.A.Y. INTERFACE // END OF TRANSMISSION</sub>
 
 </div>
